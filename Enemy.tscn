@@ -1,0 +1,56 @@
+[gd_scene load_steps=4 format=3 uid="uid://j5wfxa5dccjq"]
+
+[ext_resource type="Script" uid="uid://dcuhtvkyks34b" path="res://enemy.gd" id="1_tt7e2"]
+[ext_resource type="PackedScene" uid="uid://c8jkr21sd5grx" path="res://jett_fighting_stance.glb" id="2_s7bn3"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2hac7"]
+radius = 0.4
+
+[node name="Enemy" type="CharacterBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.19209e-07, 0)
+script = ExtResource("1_tt7e2")
+
+[node name="Sketchfab_Scene" parent="." instance=ExtResource("2_s7bn3")]
+
+[node name="Sketchfab_model" parent="Sketchfab_Scene" index="0"]
+transform = Transform3D(-0.967374, 0.253353, -5.62556e-17, 0, 2.22045e-16, 1, 0.253353, 0.967374, -2.148e-16, 0, 0, 0)
+
+[node name="Skeleton3D" parent="Sketchfab_Scene/Sketchfab_model/aa20d869eaa343a5baefc714671b961c_fbx/Object_2/RootNode/TP_Wushu_S0_Skelmesh_ao/Object_5" index="0"]
+bones/3/position = Vector3(0, 0, 1.0668)
+bones/4/rotation = Quaternion(0.0413433, -0.393356, -0.00814959, 0.91842)
+bones/5/rotation = Quaternion(0.224246, 0.0408258, -0.0571469, 0.971999)
+bones/6/rotation = Quaternion(0.047088, 0.0256003, -0.0328109, 0.998023)
+bones/7/rotation = Quaternion(-0.0400742, 0.0283625, -0.0304548, 0.99833)
+bones/8/rotation = Quaternion(-0.145994, 0.138737, 0.0483168, 0.978317)
+bones/9/rotation = Quaternion(-0.1224, 0.148748, -0.0114625, 0.981204)
+bones/59/rotation = Quaternion(0.0173039, -0.272935, 0.13725, 0.952034)
+bones/60/rotation = Quaternion(-0.507374, 0.0633178, -0.255935, 0.820402)
+bones/61/rotation = Quaternion(-2.58291e-05, -0.706515, 2.22952e-05, 0.707698)
+bones/62/rotation = Quaternion(-0.0239755, -0.136084, -0.00874027, 0.990369)
+bones/63/rotation = Quaternion(0.652859, -0.181086, 0.0227923, 0.735162)
+bones/69/rotation = Quaternion(0.0568615, -0.0162817, -0.12952, 0.989811)
+bones/73/rotation = Quaternion(0.013337, 0.00322205, -0.222927, 0.974739)
+bones/77/rotation = Quaternion(-0.123061, 0.036904, -0.431855, 0.892746)
+bones/81/rotation = Quaternion(-0.0709086, 0.00950151, -0.355807, 0.931817)
+bones/97/rotation = Quaternion(0.951269, -0.114071, -0.286486, -0.00112608)
+bones/98/rotation = Quaternion(-0.237317, -0.146089, -0.52206, 0.806097)
+bones/99/rotation = Quaternion(1.73684e-05, -0.664806, 4.40458e-05, 0.747016)
+bones/100/rotation = Quaternion(-0.0931264, -0.12076, 0.0671284, 0.986021)
+bones/101/rotation = Quaternion(0.652857, -0.181093, 0.022941, 0.735158)
+bones/108/rotation = Quaternion(0.0568201, -0.0163006, -0.129531, 0.989812)
+bones/112/rotation = Quaternion(0.013298, 0.00319635, -0.222948, 0.974734)
+bones/116/rotation = Quaternion(-0.123077, 0.0368778, -0.431874, 0.892736)
+bones/120/rotation = Quaternion(-0.070929, 0.00947431, -0.355838, 0.931804)
+bones/136/rotation = Quaternion(-0.0333745, -0.413727, -0.0118458, 0.909712)
+bones/141/rotation = Quaternion(0.350754, -0.468997, -0.26564, 0.7658)
+bones/142/rotation = Quaternion(0.000131918, 2.40874e-05, -0.397171, 0.917745)
+bones/145/rotation = Quaternion(-0.0282809, -0.137467, 0.0210195, 0.989879)
+bones/152/rotation = Quaternion(0.625063, 0.306787, -0.541664, -0.470933)
+bones/153/rotation = Quaternion(-6.01069e-07, 8.99382e-06, -0.497982, 0.867187)
+bones/156/rotation = Quaternion(-0.0204173, -0.138482, 0.275445, 0.951071)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.0404806, 0, 0.99918, 0, 1, 0, -0.99918, 0, 0.0404806, -0.058, 0.9, -0.235687)
+shape = SubResource("CapsuleShape3D_2hac7")
+
+[editable path="Sketchfab_Scene"]
